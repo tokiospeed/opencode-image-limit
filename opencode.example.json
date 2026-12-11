@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "/Users/YOUR_NAME/.config/opencode/plugins/image-limit",
+      "options": {
+        "modelLimits": {
+          "thinkingmachines/inkling-2-small": 4,
+          "mistral-large-4": 8,
+          "kimi-k3.1-pro": 16
+        },
+        "providerLimits": {
+          "nvidia": 8
+        }
+      }
+    }
+  ]
+}

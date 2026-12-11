@@ -1,0 +1,29 @@
+{
+  "name": "opencode-image-limit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenCode plugin that trims old images per request so providers like NVIDIA NIM stop rejecting sessions with 'input rejected by content safety screening'.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE",
+    "scripts"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "nvidia",
+    "nvidia-nim",
+    "content-safety",
+    "image-limit",
+    "compaction"
+  ],
+  "engines": {
+    "opencode": ">=2.4.0"
+  },
+  "license": "MIT"
+}
